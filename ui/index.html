@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ag3nt47 Project Installer</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<main>
+<header>
+  <div class="brand"><div class="mark" aria-hidden="true">A</div><div><h1>Project Installer</h1><a href="https://github.com/Ag3nt47" target="_blank" rel="noopener">github.com/Ag3nt47</a></div></div>
+  <button id="exit" type="button">Exit</button>
+</header>
+<section class="overview">
+  <div class="summary"><div id="overall" class="ring" aria-hidden="true"></div><div><h2 id="summary">Discovering projects</h2><p id="details" aria-live="polite">Connecting to GitHub</p></div></div>
+  <div class="actions"><button id="refresh" type="button">Refresh</button><button id="start" class="primary" type="button" disabled>Install all projects</button></div>
+</section>
+<div class="destination"><span id="root"></span><button id="folder" type="button">Open folder</button></div>
+<p id="error" role="alert" hidden></p>
+<section id="projects" class="projects" aria-label="GitHub projects"></section>
+</main>
+<template id="card">
+  <article class="card">
+    <div class="ring"></div>
+    <div class="info">
+      <h3><a target="_blank" rel="noopener"></a></h3>
+      <p class="stage"></p>
+      <p class="metrics" hidden></p>
+      <p class="note"></p>
+    </div>
+  </article>
+</template>
+</body>
+</html>
