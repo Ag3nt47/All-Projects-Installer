@@ -1,0 +1,5 @@
+fcb1d15eb241d28ae10a0996fc8a7c9b168f42d857f22796e4d262072401abf1  Ag3nt47-Project-Installer-Windows-x64.exe
+d802c8722758655d06487b7718ac9a29525b7abd8d608b3ed158e1383cbcd714  Ag3nt47-Project-Installer-Source.zip
+aa90ca4ab52267f34c9474bd42f3a629a85da46608fad557d662051337018cd1  Ag3nt47-Project-Installer-macOS-Apple-Silicon.zip
+2da879ac14534de996e5ea7fda0fc20404be1b993e4016c95ce595942b8c3a65  Ag3nt47-Project-Installer-macOS-Intel.zip
+a636a55d8d31f86b1940651de47e83a591ae767910ddd799239166c074ff7252  Ag3nt47-Project-Installer-Linux-x64.tar.gz
